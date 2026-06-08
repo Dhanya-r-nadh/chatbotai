@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat</title>
+</head>
+<body>
+
+<h2>Ask Questions</h2>
+
+<form method="POST">
+    <input type="text" name="question" required>
+    <button type="submit">Ask</button>
+</form>
+
+{% if answer %}
+<h3>Answer:</h3>
+<p>{{ answer }}</p>
+{% endif %}
+
+<br>
+
+<a href="/history">History</a><br>
+<a href="/upload">Upload New PDF</a><br>
+<a href="/logout">Logout</a>
+
+</body>
+</html>

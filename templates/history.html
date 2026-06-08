@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>History</title>
+</head>
+<body>
+
+<h2>History</h2>
+
+<a href="/chat">Back</a>
+
+<hr>
+
+{% for q, a, t in rows %}
+<p><b>Time:</b> {{ t }}</p>
+<p><b>Q:</b> {{ q }}</p>
+<p><b>A:</b> {{ a }}</p>
+<hr>
+{% endfor %}
+
+</body>
+</html>
